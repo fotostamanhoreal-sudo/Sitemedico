@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drguilhermemorais.netlify.app/sitemap.xml
